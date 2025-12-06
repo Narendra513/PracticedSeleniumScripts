@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test name="Test">
+  <groups>
+  <run>
+  <include name="smoke"></include>
+  </run>
+  </groups>
+    <classes>
+      <class name="JPTest.GroupingSamp">
+      </class>
+    </classes>
+  </test> 
+  <test name="Test1" enabled="false">
+    <classes>
+      <class name="JPTest.GroupingSamp">
+      <methods>
+      <include name="t7"></include>
+      </methods>
+      </class>
+    </classes>
+  </test>
+</suite> 
